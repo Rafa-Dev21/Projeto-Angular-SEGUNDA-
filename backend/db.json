@@ -1,0 +1,22 @@
+{
+  "clientes": [
+    {
+      "id": "3",
+      "nome": "Evandro",
+      "email": "teste@gmail.com",
+      "telefone": "(11)98976-7865"
+    },
+    {
+      "id": "c8kLo8J",
+      "nome": "Carlos",
+      "email": "carlinho@gmail.com",
+      "telefone": "123213"
+    },
+    {
+      "nome": "Nany",
+      "email": "nn@gmail.com",
+      "telefone": "7489372834",
+      "id": "xeCzrUE"
+    }
+  ]
+}
